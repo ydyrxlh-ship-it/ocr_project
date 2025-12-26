@@ -1,0 +1,48 @@
+# configs/paths.yaml
+# 项目路径配置
+paths:
+  # 临时目录
+  temp_dir: "/tmp/paddle_ocr_vl"
+  
+  # 默认输出目录
+  output_dir: "./output"
+  
+  # 日志目录
+  log_dir: "./logs"
+  
+  # 批量处理目录
+  batch_output_dir: "./batch_output"
+
+# 服务配置
+services:
+  # OCR服务
+  ocr_service_url: "http://127.0.0.1:10800/layout-parsing"
+  
+  # LLM服务
+  llm_service_url: "http://172.19.160.1:11434"
+
+# 处理配置
+processing:
+  # 并行处理配置
+  max_ocr_workers: 4
+  max_llm_workers: 2
+  max_cpu_workers: 8
+  
+  # 功能配置
+  enable_formula_correction: true
+  enable_table_correction: true
+  enable_image_extraction: true
+  save_multiple_formats: true
+  
+  # 图片处理配置
+  pdf_dpi: 200
+  image_quality: 95
+  
+  # 模型配置
+  default_llm_model: "qwen2.5:7b-instruct-q4_K_M"
+
+# 日志配置
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  datefmt: "%Y-%m-%d %H:%M:%S"

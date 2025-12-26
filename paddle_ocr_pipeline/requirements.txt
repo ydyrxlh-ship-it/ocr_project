@@ -1,0 +1,31 @@
+# requirements.txt
+# 核心依赖
+paddleocr
+paddlepaddle
+paddlex
+pdf2image
+pillow
+
+# OCR相关
+requests
+numpy
+opencv-python
+
+# 文本处理
+beautifulsoup4
+html2text
+markdown
+lxml
+
+# 并行处理
+concurrent-futures
+tqdm
+
+# 工具类
+pyyaml
+python-dotenv
+colorlog
+
+# 开发工具
+pytest
+ipython

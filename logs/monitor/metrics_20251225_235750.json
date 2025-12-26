@@ -1,0 +1,42 @@
+[
+  {
+    "timestamp": "2025-12-25T23:57:45.409326",
+    "cpu": {
+      "percent_per_core": [
+        21.2,
+        5.9,
+        7.1,
+        14.3,
+        9.9,
+        14.7,
+        9.0,
+        18.2,
+        16.8,
+        1.0,
+        43.4,
+        1.0
+      ],
+      "percent_total": 13.541666666666666
+    },
+    "memory": {
+      "total_gb": 15.526557922363281,
+      "used_gb": 13.42034912109375,
+      "percent": 86.4
+    },
+    "gpu": [
+      {
+        "id": 0,
+        "name": "NVIDIA GeForce RTX 4060 Ti",
+        "load": 1.0,
+        "memory_used": 13610.0,
+        "memory_total": 16380.0,
+        "temperature": 34.0
+      }
+    ],
+    "disk": {
+      "total_gb": 1006.853931427002,
+      "used_gb": 37.33876419067383,
+      "percent": 3.9
+    }
+  }
+]

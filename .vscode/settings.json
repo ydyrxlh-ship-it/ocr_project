@@ -1,0 +1,22 @@
+//{
+//    "python-envs.defaultEnvManager": "ms-python.python:conda",
+//    "python-envs.defaultPackageManager": "ms-python.python:conda",
+//    "python-envs.pythonProjects": []
+//    "python.analysis.extraPaths": ["home\lh\ocr_project"]
+//}
+//
+{
+    // ✅ 指定你当前使用的 Conda 环境中的 Python 解释器
+    "python.defaultInterpreterPath": "~/miniconda3/envs/paddleocr-vllm/bin/python",
+
+    // ✅ 关键：让 Pylance 找到你项目内的模块（比如 from item.xxx import yyy）
+    "python.analysis.extraPaths": [
+        "./"
+    ],
+
+    // ✅ 可选：在终端中自动激活 Conda 环境
+    "python.terminal.activateEnvironment": true,
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda",
+    "python-envs.pythonProjects": []
+}
